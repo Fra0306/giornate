@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diario · Le giornate che lavori e chi deve ancora pagarle</title>
+<meta name="description" content="Diario è l'app per iPhone che registra le giornate di lavoro, i compensi e chi ti deve ancora pagare.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"%3E%3Crect width="100" height="100" rx="23" fill="%2315171c"/%3E%3Crect x="26" y="26" width="14" height="14" rx="4" fill="%23ecebe7"/%3E%3Crect x="43" y="26" width="14" height="14" rx="4" fill="%23ecebe7"/%3E%3Crect x="60" y="26" width="14" height="14" rx="4" fill="%23ecebe7"/%3E%3Crect x="26" y="43" width="14" height="14" rx="4" fill="%23ecebe7"/%3E%3Crect x="43" y="43" width="14" height="14" rx="4" fill="%23ecebe7"/%3E%3Crect x="60" y="43" width="14" height="14" rx="4" fill="%237b96ff"/%3E%3Crect x="27.5" y="61.5" width="11" height="11" rx="3" fill="none" stroke="%23ecebe7" stroke-width="2.5" opacity="0.45"/%3E%3Crect x="44.5" y="61.5" width="11" height="11" rx="3" fill="none" stroke="%23ecebe7" stroke-width="2.5" opacity="0.45"/%3E%3Crect x="61.5" y="61.5" width="11" height="11" rx="3" fill="none" stroke="%23ecebe7" stroke-width="2.5" opacity="0.45"/%3E%3C/svg%3E">
+<style>
+  :root {
+    --ink: #1e2330;
+    --muted: #5d6270;
+    --line: #e4e1da;
+    --paper: #faf9f6;
+    --accent: #2b4fd8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #ecebe7; --muted: #a3a6ae; --line: #2c2f37; --paper: #15171c; --accent: #7b96ff; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 72px 24px 64px; }
+  .hero { text-align: center; }
+  .hero svg { width: 112px; height: 112px; border-radius: 25px; box-shadow: 0 6px 24px rgba(0,0,0,.12); }
+  h1 { font-size: 44px; letter-spacing: -0.03em; margin: 24px 0 6px; }
+  .tagline { font-size: 22px; line-height: 1.35; color: var(--muted); margin: 0 auto; max-width: 420px; }
+  .features { list-style: none; padding: 0; margin: 56px 0 0; display: grid; gap: 28px; }
+  .features li { display: grid; grid-template-columns: 40px 1fr; gap: 16px; align-items: start; }
+  .features svg { width: 30px; height: 30px; color: var(--accent); margin-top: 2px; }
+  .features strong { display: block; font-size: 18px; margin-bottom: 2px; }
+  .features span { color: var(--muted); }
+  .note {
+    margin-top: 56px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 22px;
+    color: var(--muted);
+  }
+  .note strong { color: var(--ink); }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; display: flex; gap: 16px; flex-wrap: wrap; }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <svg viewBox="0 0 100 100" role="img" aria-label="Icona di Diario"><rect width="100" height="100" fill="#15171c"/><rect x="26" y="26" width="14" height="14" rx="4" fill="#ecebe7"/><rect x="43" y="26" width="14" height="14" rx="4" fill="#ecebe7"/><rect x="60" y="26" width="14" height="14" rx="4" fill="#ecebe7"/><rect x="26" y="43" width="14" height="14" rx="4" fill="#ecebe7"/><rect x="43" y="43" width="14" height="14" rx="4" fill="#ecebe7"/><rect x="60" y="43" width="14" height="14" rx="4" fill="#7b96ff"/><rect x="27.5" y="61.5" width="11" height="11" rx="3" fill="none" stroke="#ecebe7" stroke-width="2.5" opacity="0.45"/><rect x="44.5" y="61.5" width="11" height="11" rx="3" fill="none" stroke="#ecebe7" stroke-width="2.5" opacity="0.45"/><rect x="61.5" y="61.5" width="11" height="11" rx="3" fill="none" stroke="#ecebe7" stroke-width="2.5" opacity="0.45"/></svg>
+    <h1>Diario</h1>
+    <p class="tagline">Le giornate che lavori e chi deve ancora pagarle.</p>
+  </section>
+
+  <ul class="features">
+    <li>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
+      <div><strong>Un tocco a fine giornata</strong><span>«Ho lavorato oggi» e la giornata è registrata, con il compenso giusto.</span></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M15.5 8.5a4 4 0 1 0 0 7M7 11h6M7 13.5h6"/></svg>
+      <div><strong>Sai chi ti deve pagare</strong><span>Per ogni committente vedi quanto manca, da quando e cosa è in ritardo.</span></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8l8 4.4v9.6l-8 4.4-8-4.4V7.2z"/><path d="M4 7.2l8 4.4 8-4.4M12 11.6v9.6"/></svg>
+      <div><strong>Lavori a prezzo fisso</strong><span>A parte dalle giornate, con consegna, anticipi e saldo.</span></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>
+      <div><strong>Agenda con promemoria</strong><span>Segni le giornate da fare e le consegne: quel giorno ti chiede com'è andata.</span></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18.5h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.5 9.6 4.5 4.5 0 0 0 7 18.5z"/><path d="M9.5 13.5l2 2 3.5-3.8"/></svg>
+      <div><strong>I tuoi dati al sicuro</strong><span>Con un account Apple, Google o email li ritrovi su ogni dispositivo, anche se cambi telefono.</span></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l6-4v15M10 20h10V11l-6-3"/><path d="M13 13h4M13 16.5h4"/></svg>
+      <div><strong>Per le aziende</strong><span>Con un codice i tuoi lavoratori si collegano: ricevi le loro giornate, le confermi o le correggi e registrate i pagamenti con doppia conferma. Le loro note restano private.</span></div>
+    </li>
+  </ul>
+
+  <p class="note"><strong>Niente pubblicità, niente tracciamento.</strong> Puoi usare Diario anche senza account: in quel caso i dati restano solo sul tuo iPhone. Leggi l'<a href="privacy.html">informativa sulla privacy</a>.</p>
+
+  <footer>
+    <span>Diario per iPhone</span>
+    <a href="privacy.html">Privacy</a>
+  </footer>
+</main>
+</body>
+</html>
